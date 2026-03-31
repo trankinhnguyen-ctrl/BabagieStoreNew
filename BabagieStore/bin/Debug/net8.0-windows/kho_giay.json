@@ -1,0 +1,44 @@
+[
+  {
+    "TenMau": "jordan ",
+    "GiaBan": 2599999.0,
+    "DuongDanAnh": "C:\\Users\\aicha\\Pictures\\Roblox\\RobloxScreenShot20260325_114547028.png",
+    "DanhSachMau": [
+      {
+        "TenMau": "đen",
+        "DanhSachSize": [
+          {
+            "TenSize": "40",
+            "SoLuong": 44
+          },
+          {
+            "TenSize": "41",
+            "SoLuong": 55
+          },
+          {
+            "TenSize": "42",
+            "SoLuong": 66
+          }
+        ]
+      },
+      {
+        "TenMau": "trắng",
+        "DanhSachSize": [
+          {
+            "TenSize": "40",
+            "SoLuong": 77
+          },
+          {
+            "TenSize": "41",
+            "SoLuong": 88
+          },
+          {
+            "TenSize": "42",
+            "SoLuong": 99
+          }
+        ]
+      }
+    ],
+    "TongTonKho": 429
+  }
+]
